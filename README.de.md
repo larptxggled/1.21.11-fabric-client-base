@@ -1,4 +1,4 @@
-# 1.21.11 Injectable Client Base
+# 1.21.11 Fabric Client Base
 
 Eine kleine, saubere Grundlage für deinen eigenen Client für Minecraft 1.21.11: nur das Menü, das Modul-System und drei einfache Module. Frei für alle, ohne Credit.
 
@@ -11,7 +11,7 @@ Eine kleine, saubere Grundlage für deinen eigenen Client für Minecraft 1.21.11
 - Einstellungen und Tasten werden automatisch gespeichert
 - Ein neues Modul ist eine Klasse und eine Zeile Code
 
-**So wird sie geladen:** als Fabric-Mod. Fabric lädt sie beim Start aus deinem `mods`-Ordner ins Spiel. Es gibt kein eigenes Injector-Programm, das sich an ein laufendes Spiel hängt.
+**So wird sie geladen:** als Fabric-Mod. Leg sie in deinen `mods`-Ordner, dann lädt Fabric sie beim Start des Spiels.
 
 ## Loslegen
 
