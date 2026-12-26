@@ -1,0 +1,7 @@
+{
+	"providers": [
+		{ "type": "space", "advances": { " ": 2.5 } },
+		{ "type": "ttf", "file": "clientbase:inter.ttf", "size": 9, "oversample": 2 },
+		{ "type": "reference", "id": "minecraft:default" }
+	]
+}

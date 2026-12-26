@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "dev.clientbase.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"AbstractContainerScreenAccessor",
+		"KeyboardHandlerMixin",
+		"LevelRendererMixin",
+		"MinecraftInvoker"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

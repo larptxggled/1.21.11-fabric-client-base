@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Minecraft dev run folder (worlds, logs, options)
+run/
+
+# Logs and local tools (can contain user names and paths)
+*.log
+hs_err_pid*
+crash-reports/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
